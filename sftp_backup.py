@@ -118,10 +118,10 @@ if __name__ == "__main__":
 
     if args.restore:
         restore(outline_volume)
-        exit(0)
+        sys.exit(0)
 
     if args.download:
         download()
-        exit(0)
+        sys.exit(0)
 
     backup(outline_volume, archive_path=args.archive_path)
